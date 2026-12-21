@@ -31,4 +31,9 @@
 - **🌾 Panduan Musim Panen Bulanan**
   - Otomatis mendeteksi bulan berjalan dengan pilihan navigasi lengkap Januari–Desember.
   - Filter status tanaman: **Panen Raya**, **Mulai Panen**, dan **Sedang Tanam**.
-  - Dilengkapi informasi estimasi harga pasar dan tips perawatan singkat untu
+  - Dilengkapi informasi estimasi harga pasar dan tips perawatan singkat
+
+
+    ## Link mediafire
+    https://www.mediafire.com/file/55nhrlez1tln18p/JUJUR_v1.0.0_1797568914623.apk/file
+
